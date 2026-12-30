@@ -8,3 +8,4 @@ public class Day1Array{
         System.out.println("sum="+sum);
     }
 }
+
